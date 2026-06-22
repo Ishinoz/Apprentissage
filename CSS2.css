@@ -1,0 +1,241 @@
+body {
+    background-image: url("image/cp77.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+header {
+    border: 3px solid yellow;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 10px 20px;
+    box-sizing: border-box;
+}
+
+
+#titre {
+    width: 200px;
+    justify-self: start;
+}
+
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    justify-self: center;
+    flex-wrap: wrap;
+}
+
+li a {
+    color: rgba(255, 255, 0, 0.8);
+    text-decoration: none;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    text-shadow: 0 0 5px #00ffff,
+                 0 0 10px #00ffff,
+                 0 0 20px #00ffff;
+}
+
+/* TIKTOK */
+.tiktok {
+    justify-self: end;
+    display: flex;
+    align-items: center;
+}
+
+.tiktok img {
+    width: 28px;
+    height: 28px;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    
+}
+
+.tiktok img:hover {
+    transform: scale(1.2);
+    filter: drop-shadow(0 0 10px #ff0050);
+}
+
+.desc {
+  
+   justify-self: center; 
+    font-family: 'Orbitron', sans-serif;
+    color: yellow;
+    margin-top: 40px;
+}
+
+.desc p {
+    color: white;
+    padding-left: 60px;
+}
+
+.contenu-videos {
+width: 90%;
+max-width: 1100px;
+margin: 40px auto;
+}
+
+.date {
+    color: cyan !important;
+}
+
+.teub {
+    width: 350px;
+    min-height: 170px;
+
+    display: flex;
+    justify-content: center;
+
+    color: yellow;
+
+    border: 2px dashed yellow;
+
+    background-color: rgba(255,255,0,0.05);
+}
+
+#v1 {
+width: 350px;
+}
+#v2 {
+    width: 350px;
+}
+
+.carte-videos {
+    display: flex;
+    gap: 200px;
+    margin-bottom: 35px;
+    padding: 20px;
+
+    background-color: rgba(0,0,0,0.88);
+
+    border: 2px solid yellow;
+    border-radius: 15px;
+    font-family: 'Orbitron', sans-serif;
+
+    transition: 0.3s;
+}
+.carte-videos:hover {
+    box-shadow: 
+   0 0 10px yellow,
+   0 0 10px yellow;
+}
+
+
+.btn {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 10px 20px;
+
+    border: 2px solid cyan;
+
+    color: cyan;
+    text-decoration: none;
+    
+    transition: 0.3s;
+}
+.btn:hover {
+    background-color: #00ffff;
+    color: black;
+     box-shadow:
+        0 0 10px cyan,
+        0 0 20px cyan;
+}
+
+
+
+h2 {
+    color: yellow;
+}
+
+.carte-videos2 {
+    display: flex;
+    gap: 200px;
+    margin-bottom: 35px;
+    padding: 20px;
+
+    background-color: rgba(0,0,0,0.88);
+
+    border: 2px solid yellow;
+    border-radius: 15px;
+    font-family: 'Orbitron', sans-serif;
+
+    transition: 0.3s;
+   
+}
+.carte-videos2:hover {
+    box-shadow: 
+   0 0 10px yellow,
+   0 0 10px yellow;
+}
+
+.burger {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    .burger {
+    display: block;
+    background: none;
+    border: 2px solid yellow;
+    color: yellow;
+    font-size: 25px;
+    padding: 5px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    justify-self: center;
+}
+
+#menu {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#menu.active {
+    display: flex;
+}
+    header {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        gap: 10px;
+        text-align: center;
+    }
+
+    #titre {
+        justify-self: center;
+        width: 160px;
+    }
+
+    ul {
+        justify-self: center;
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .tiktok {
+        justify-self: center;
+    }
+
+    .review {
+        width: 95%;
+        margin: 20px auto;
+        padding: 20px 15px;
+    }
+
+    #video {
+        max-width: 100%;
+    }
+}
